@@ -1,0 +1,12 @@
+{
+  "name": "SSB Garuda Madina Jaya - Finance",
+  "description": "Financial system optimized for Android build on low-spec devices.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "android_config": {
+    "package_name": "com.ssb.garuda.madinajaya",
+    "ram_optimization": "active",
+    "jvm_max_heap": "1024m"
+  }
+}

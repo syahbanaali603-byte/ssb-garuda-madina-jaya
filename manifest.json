@@ -1,0 +1,18 @@
+
+{
+  "name": "SSB Garuda Madina Jaya",
+  "short_name": "GarudaFinance",
+  "description": "Sistem Keuangan SSB Garuda Madina Jaya",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#064e3b",
+  "theme_color": "#064e3b",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/5310/5310671.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
